@@ -14,6 +14,20 @@ import os
 # The turn is treating the snooze as a formal agreement with
 # terms, which makes the lateness sound almost contractual.
 # Short enough to text, which is where excuses actually live.
+# Draft notes kept with the entry:
+# - Under 120 characters there is no room for a story, so the
+#   excuse is one image: the alarm did its job perfectly and
+#   the human is the only faulty component in the system.
+# - Negotiations is the turn: snoozing becomes diplomacy, with
+#   rounds, terms and a result, instead of plain laziness.
+# - "Lost on points" borrows boxing scoring, which implies it
+#   was close and judged, a funnier shame than a knockout.
+# - Everyone has signed that 7 a.m. treaty, so the culprit is
+#   one nobody can argue with, including the person hearing it.
+# - Short enough to actually text, which is where excuses for
+#   being late really live; 97 characters inside the gate.
+# - No traffic, no cat, no weather: the opponent is a button,
+#   and losing to it is the most honest shame available.
 LINE = 'My alarm went off on time; I just entered negotiations with the snooze button and lost on points.'
 
 
